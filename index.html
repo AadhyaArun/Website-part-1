@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            background-color: blanchedalmond;
+        }
+        .topnav {
+            text-align: center;
+            overflow: hidden;
+            background-color: tan;
+        }
+        .topnav a{
+            float: left;
+            color: saddlebrown;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+        .topnav a :hover{
+            color: black;
+            font-size: 19px;
+        }
+        .topnav a :active{
+            background-color: bisque;
+            color: brown;
+        }
+    </style>
+</head>
+<body>
+    <center>
+    <div class="topnav">
+        <a class="active"> Home </a>
+        <a> Menu </a>
+        <a> Order_Now </a>
+        <a> Gallery </a>
+        <a> Contact_Us</a>
+    </div>
+    <section>
+        <img class="mySlides" src="download (1).jpg" style="height: 500px;">
+        <img class="mySlides" src="download (16).jpg" style="height: 500px;">
+        <img class="mySlides" src="download.jpg" style="height: 500px;">
+        <img class="mySlides" src="images (1).jpg" style="height: 500px;">
+        <img class="mySlides" src="images (2).jpg" style="height: 500px;">
+        <img class="mySlides" src="images.jpg" style="height: 500px;">
+    </section>
+    <script>
+        var myIndex = 0;
+        carousal();
+        function carousal() {
+            var i;
+            var x = document.getElementsByClassName("mySlides");
+            for (i=0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            myIndex++ 
+            if (myIndex > x.length) {myIndex = 1}
+            x[myIndex-1].style.display = "block";
+            setTimeout(carousal, 2500);
+        }
+    </script>
+</body>
+</html>
